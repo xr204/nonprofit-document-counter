@@ -1,0 +1,2 @@
+"""Nonprofit document counter service."""
+
